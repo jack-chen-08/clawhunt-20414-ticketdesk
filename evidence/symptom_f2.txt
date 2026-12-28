@@ -1,0 +1,8 @@
+### symptom_probe F2  start=2026-12-28T20:34:14+08:00
+build_exit=0  (reference + starter lib/store.js，不注入 COLDOPS_DATA_DIR)
+GET /api/healthz -> 200
+GET /api/tickets -> 500
+GET / -> 500
+GET /api/stats -> 500
+server_log_hit= ⨯ Error: COLDOPS_DATA_DIR is not set: 请把它指向数据目录（见 .env.example）
+end=2026-12-28T20:34:25+08:00

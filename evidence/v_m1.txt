@@ -1,0 +1,23 @@
+### target=m1  start=2026-12-28T20:32:11+08:00
+== verifier 20414 ==
+target=/home/ubuntuuser/work/b5/won/20414/pkg/mutants/m1_basepath
+deps=/home/ubuntuuser/work/b5/next-shared/node_modules
+V01 PASS 依赖/脚本自洽 next=14.2.15 react=18.3.1 react-dom=18.3.1
+V02 PASS exit=0 9s 清洁环境(无 COLDOPS_DATA_DIR/PORT)
+V03 FAIL basePath='/console' assetPrefix='/console'
+V04 FAIL 未在注入的 PORT 就绪： ✓ Ready in 267ms
+V05 FAIL 未在注入的 PORT 就绪： ✓ Ready in 267ms
+V06 FAIL 未在注入的 PORT 就绪： ✓ Ready in 267ms
+V07 FAIL 未在注入的 PORT 就绪： ✓ Ready in 267ms
+V08 FAIL 未在注入的 PORT 就绪： ✓ Ready in 267ms
+V09 FAIL 未在注入的 PORT 就绪： ✓ Ready in 267ms
+V10 FAIL 未在注入的 PORT 就绪： ✓ Ready in 267ms
+V11 FAIL 未在注入的 PORT 就绪： ✓ Ready in 267ms
+V12 FAIL 未执行（前置步骤失败）
+V13 FAIL 未在注入的 PORT 就绪： ✓ Ready in 267ms
+V14 FAIL 未在注入的 PORT 就绪： ✓ Ready in 267ms
+V15 FAIL 未在注入的 PORT 就绪： ✓ Ready in 267ms
+V16 FAIL 未在注入的 PORT 就绪： ✓ Ready in 267ms
+V17 PASS 无跨题残留
+== summary pid=20414 expected=17 recorded=17 passed=3 failed=14 verdict=RED
+exit=1  end=2026-12-28T20:33:21+08:00

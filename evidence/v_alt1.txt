@@ -1,0 +1,23 @@
+### target=alt1  start=2026-12-28T20:32:00+08:00
+== verifier 20414 ==
+target=/home/ubuntuuser/work/b5/won/20414/pkg/variants/alt_1
+deps=/home/ubuntuuser/work/b5/next-shared/node_modules
+V01 PASS 依赖/脚本自洽 next=14.2.15 react=18.3.1 react-dom=18.3.1
+V02 PASS exit=0 9s 清洁环境(无 COLDOPS_DATA_DIR/PORT)
+V03 PASS basePath='' assetPrefix=''
+V04 PASS healthz=200 {"status":"ok","service":"coldops"}（PORT=58641 生效）
+V05 PASS count=8 len=8 open=5 closed=3
+V06 PASS ?status=open→5  ?status=closed→3
+V07 PASS total=8 by_status={"open": 5, "closed": 3}
+V08 PASS CT-240001→status=closed closed_at=2026-12-28T20:32:09+08:00
+V09 PASS 写后 by_status={"closed": 4, "open": 4}（期望 open=4 closed=4，非构建期快照）
+V10 PASS ?status=open→4（期望 4）
+V11 PASS data/tickets.json 中 CT-240001 status=closed closed_at=2026-12-28T20:32:09+08:00
+V12 PASS COLDOPS_DATA_DIR=/tmp/b5v_data_suj_mbur 起第二实例 → count=5（期望 5）
+V13 PASS HTTP 200 ticket-row行=8 stat-closed=4 total=8（写后应为 4）
+V14 PASS 点 filter-open → filter-row=4（期望 4）list-error=False
+V15 PASS 点 filter-all → 8 行（期望 8）；reload 后 stat-closed=4（期望 4）
+V16 PASS 重复close→409(时间戳未改写=True) 未知id→404
+V17 PASS 无跨题残留
+== summary pid=20414 expected=17 recorded=17 passed=17 failed=0 verdict=GREEN
+exit=0  end=2026-12-28T20:32:11+08:00

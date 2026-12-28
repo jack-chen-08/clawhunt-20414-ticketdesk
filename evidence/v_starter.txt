@@ -1,0 +1,23 @@
+### target=starter  start=2026-12-28T20:31:42+08:00
+== verifier 20414 ==
+target=/home/ubuntuuser/work/b5/won/20414/pkg/02_starter
+deps=/home/ubuntuuser/work/b5/next-shared/node_modules
+V01 FAIL 缺 react-dom; next 未锁版本(latest); react 未锁版本(^18.2.0); next 非 14.x(latest)
+V02 FAIL exit=1 Failed to compile.
+V03 FAIL basePath='/console' assetPrefix='/console'
+V04 FAIL 构建失败，跳过起服
+V05 FAIL 构建失败，跳过起服
+V06 FAIL 构建失败，跳过起服
+V07 FAIL 构建失败，跳过起服
+V08 FAIL 构建失败，跳过起服
+V09 FAIL 构建失败，跳过起服
+V10 FAIL 构建失败，跳过起服
+V11 FAIL 构建失败，跳过起服
+V12 FAIL 未执行（前置步骤失败）
+V13 FAIL 构建失败，跳过起服
+V14 FAIL 构建失败，跳过起服
+V15 FAIL 构建失败，跳过起服
+V16 FAIL 构建失败，跳过起服
+V17 PASS 无跨题残留
+== summary pid=20414 expected=17 recorded=17 passed=1 failed=16 verdict=RED
+exit=1  end=2026-12-28T20:31:48+08:00

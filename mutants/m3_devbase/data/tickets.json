@@ -1,0 +1,74 @@
+[
+  {
+    "id": "CT-240001",
+    "site": "城东冷库 A 库",
+    "city": "湛江",
+    "target_c": -18,
+    "status": "open",
+    "checked_at": "2026-12-27T08:10:00+08:00",
+    "closed_at": null
+  },
+  {
+    "id": "CT-240002",
+    "site": "城东冷库 B 库",
+    "city": "湛江",
+    "target_c": -18,
+    "status": "open",
+    "checked_at": "2026-12-27T08:25:00+08:00",
+    "closed_at": null
+  },
+  {
+    "id": "CT-240003",
+    "site": "霞山配送中心",
+    "city": "湛江",
+    "target_c": 4,
+    "status": "closed",
+    "checked_at": "2026-12-26T21:40:00+08:00",
+    "closed_at": "2026-12-26T22:05:00+08:00"
+  },
+  {
+    "id": "CT-240004",
+    "site": "赤坎前置仓",
+    "city": "湛江",
+    "target_c": 2,
+    "status": "open",
+    "checked_at": "2026-12-27T09:00:00+08:00",
+    "closed_at": null
+  },
+  {
+    "id": "CT-240005",
+    "site": "坡头水产码头",
+    "city": "湛江",
+    "target_c": -25,
+    "status": "closed",
+    "checked_at": "2026-12-25T18:30:00+08:00",
+    "closed_at": "2026-12-25T18:52:00+08:00"
+  },
+  {
+    "id": "CT-240006",
+    "site": "麻章分拨站",
+    "city": "湛江",
+    "target_c": 0,
+    "status": "open",
+    "checked_at": "2026-12-27T09:30:00+08:00",
+    "closed_at": null
+  },
+  {
+    "id": "CT-240007",
+    "site": "开发区保税库",
+    "city": "湛江",
+    "target_c": -18,
+    "status": "open",
+    "checked_at": "2026-12-27T10:05:00+08:00",
+    "closed_at": null
+  },
+  {
+    "id": "CT-240008",
+    "site": "遂溪中转仓",
+    "city": "湛江",
+    "target_c": 4,
+    "status": "closed",
+    "checked_at": "2026-12-24T14:00:00+08:00",
+    "closed_at": "2026-12-24T14:20:00+08:00"
+  }
+]

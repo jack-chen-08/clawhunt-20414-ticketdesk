@@ -1,0 +1,22 @@
+--- a/.env.example
++++ b/.env.example
+@@ -1,4 +1,4 @@
+-# 必须设置：数据目录
+-COLDOPS_DATA_DIR=/srv/coldops/data
+-# 客户端接口基址（构建期注入）
+-NEXT_PUBLIC_API_BASE=http://localhost:4000
++# 可选：数据目录；不设则用工程内 ./data
++COLDOPS_DATA_DIR=
++# 可选：客户端接口基址；不设则走同源相对路径（推荐留空）
++# NEXT_PUBLIC_API_BASE=
+--- a/components/FilterBar.js
++++ b/components/FilterBar.js
+@@ -3,7 +3,7 @@
+ import { useState } from "react";
+ import { useSearchParams } from "next/navigation";
+ 
+-const API_BASE = process.env.NEXT_PUBLIC_API_BASE || "http://localhost:4000";
++const API_BASE = process.env.NEXT_PUBLIC_API_BASE || "";
+ 
+ export default function FilterBar() {
+   const search = useSearchParams();

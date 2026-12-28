@@ -1,0 +1,15 @@
+--- a/lib/store.js
++++ b/lib/store.js
+@@ -2,11 +2,7 @@
+ import path from "node:path";
+ 
+ export function dataDir() {
+-  const dir = process.env.COLDOPS_DATA_DIR;
+-  if (!dir) {
+-    throw new Error("COLDOPS_DATA_DIR is not set: 请把它指向数据目录（见 .env.example）");
+-  }
+-  return dir;
++  return process.env.COLDOPS_DATA_DIR || path.join(process.cwd(), "data");
+ }
+ 
+ export function dataFile() {

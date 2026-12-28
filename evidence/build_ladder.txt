@@ -1,0 +1,17 @@
+### build_ladder start=2026-12-28T20:30:54+08:00  deps=/home/ubuntuuser/work/b5/next-shared/node_modules
+S0 state=starter build_exit=1  first_hit=Module build failed: UnhandledSchemeError: Reading from "node:fs" is not handled by plugins (Unhandled scheme).
+--- apply 01_package_deps.patch
+S1 state=fix01..01 build_exit=1  first_hit=Module build failed: UnhandledSchemeError: Reading from "node:fs" is not handled by plugins (Unhandled scheme).
+--- apply 02_store_data_dir.patch
+S2 state=fix01..02 build_exit=1  first_hit=Module build failed: UnhandledSchemeError: Reading from "node:fs" is not handled by plugins (Unhandled scheme).
+--- apply 03_api_runtime.patch
+S3 state=fix01..03 build_exit=0  first_hit=<none>
+--- apply 04_dynamic_rendering.patch
+S4 state=fix01..04 build_exit=0  first_hit=<none>
+--- apply 05_next_config.patch
+S5 state=fix01..05 build_exit=0  first_hit=<none>
+--- apply 06_start_port.patch
+S6 state=fix01..06 build_exit=0  first_hit=<none>
+--- apply 07_client_api_base.patch
+S7 state=fix01..07 build_exit=0  first_hit=<none>
+### ladder end=2026-12-28T20:31:42+08:00

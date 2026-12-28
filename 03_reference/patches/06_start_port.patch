@@ -1,0 +1,11 @@
+--- a/package.json
++++ b/package.json
+@@ -8,7 +8,7 @@
+   "scripts": {
+     "dev": "next dev",
+     "build": "next build",
+-    "start": "next start -p 8080"
++    "start": "next start"
+   },
+   "dependencies": {
+     "next": "14.2.15",
